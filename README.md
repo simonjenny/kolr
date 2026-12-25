@@ -2,6 +2,8 @@
 
 A color mixing game where players blend RGB colors to match target colors as closely as possible.
 
+![KOLR on a phone: menu with the modes Classic, Time Attack, Survival and Daily Challenge](docs/social-preview.png)
+
 **Play now:** https://kolr.b65.ch
 
 ## About
@@ -49,4 +51,4 @@ Deployment is handled automatically via GitHub Actions. Push to `main` or trigge
 
 ## License
 
-MIT
+[MIT](LICENSE)
